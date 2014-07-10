@@ -3,9 +3,10 @@ Conventions: File paths are relative to the repository root.
 ## Preparations
 
 Make sure you have Java (JRE) on your system: if the command 
-
-  * $ which java 
-  * responses with a file path, like /usr/bin/java, then your fine, otherwise browse to [java download page](http://java.com/en/download/) and download the JRE. 
+```
+$ which java
+```
+responds with a file path, like /usr/bin/java, then you're fine, otherwise browse to the [java download page](http://java.com/en/download/) and download the JRE. 
 
   
 Now, browse to [netbeans download page](https://netbeans.org/downloads/) and download the C++ or "All" bundled Netbeans distribution. Navigate to the downloaded file in a terminal and run "chmod +x &lt;netbeans-script&gt;" then ./&lt;netbeans-script&gt; to install. Note, the "All" bundle will probably require JDK (Java Development Kit) to be installed on your computer, [download jdk](http://www.oracle.com/technetwork/java/javase/downloads/index.html). 
