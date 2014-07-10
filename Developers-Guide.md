@@ -14,7 +14,7 @@ The class diagram contains all the important interfaces and their inheritance st
 
 All classes in RevBayes should derive from RbObject, our main base class. 
 
-    _**Functions you have to overwrite:**_
+**Functions you have to overwrite:**
 
 **clone()**: The clone function should make a deep copy of the object and return a pointer to the cloned object. Commonly this function will just call the copy constructor. We use the clone function so that we can create copies of the actual object (the derived class implementation) even if we only have a pointer to the base class. 
     
