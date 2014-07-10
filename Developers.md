@@ -21,7 +21,7 @@ If you want to get started programming in RevBayes and you want to use one of th
 
 ## Developers' Guide: adding a new model
 
-UNDER CONSTRUCTION Implementing a new model: [[Model-Implementation-Template]]. 
+UNDER CONSTRUCTION Implementing a new model: [[Model Implementation Template]]. 
 
   
 
