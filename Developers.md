@@ -2,11 +2,6 @@ This is the main page for developers of RevBayes. You should only read this page
 
 We will start from here to direct to the different topics about programming in RevBayes. 
 
-  
-
-
-[TOC]
-
 ## Developers-Manual
 
 The basic syntax and use of RevBayes is described in our [user-manual](Introduction). We assume all developers are at least to some extend familiar with using RevBayes. 
