@@ -15,17 +15,17 @@ Here you can see that comments always start with the symbol '#'. Everything afte
 Additionally to these simple mathematical operations we provide some standard math functions which can be called 
     
     RevBayes > # Math-Functions
-    RevBayes > exp(1)                                      # exponential function
-    RevBayes > ln(1)                                       # logarithmic function with natural base
-    RevBayes > sqrt(16)                                    # square root function 
-    RevBayes > power(2,2)                                  # power function: power(a,b) = a^b
+    RevBayes > exp(1)                           # exponential function
+    RevBayes > ln(1)                            # logarithmic function with natural base
+    RevBayes > sqrt(16)                         # square root function 
+    RevBayes > power(2,2)                       # power function: power(a,b) = a^b
     
     RevBayes > # distribution functions
-    RevBayes > dexponential(x=1,rate=1)                    # exponential distribution density function
-    RevBayes > qexponential(0.5,1)                         # exponential distribution quantile function
-    RevBayes > rexponential(n=10,1)                        # random draws from an exponential distribution
-    RevBayes > dnorm(-2.0,0.0,1.0)                         # normal distribution density function
-    RevBayes > rnorm(n=10,0,1)                             # random draws from a normal distribution
+    RevBayes > dexponential(x=1,rate=1)         # exponential distribution density function
+    RevBayes > qexponential(0.5,1)              # exponential distribution quantile function
+    RevBayes > rexponential(n=10,1)             # random draws from an exponential distribution
+    RevBayes > dnorm(-2.0,0.0,1.0)              # normal distribution density function
+    RevBayes > rnorm(n=10,0,1)                  # random draws from a normal distribution
 
 If you do not remember what the parameter or parameter names of a function are, then you can simply type in the function name and RevBayes will tell you the possible parameters with their names.
 
@@ -36,23 +36,23 @@ The next, and very important feature of RevBayes, is how to declare variables. W
 First, we created a constant variable with name 'a' and assigned the value 1 to it. The left arrow assignment (<code><-</code>) will always create a constant variable.
 
     RevBayes > # Variable assignment: constant and deterministic
-    RevBayes > a <- 1                                     # assignment of constant node 'a'
+    RevBayes > a <- 1                           # assignment of constant node 'a'
 
 You saw the value of 'a' by just typing in the variable name and pressing enter.
 
-    RevBayes > a                                          # printing the value of 'a'
+    RevBayes > a                                # printing the value of 'a'
 
 Next, we created a deterministic variable computed by <code>exp(a)</code> and another deterministic variable 'c' computed by <code>ln(b)</code>. Deterministic variables are always created using the colon-equal assignment (<code>:=</code>). 
 
-    RevBayes > b := exp(a)                                # assignment of deterministic node 'b' with the exponential function with parameter 'a'
-    RevBayes > b                                          # printing the value of 'b'
-    RevBayes > c := ln(b)                                 # assignment of deterministic node 'c' with logarithmic function with parameter 'b'
-    RevBayes > c                                          # printing the value of 'c'
+    RevBayes > b := exp(a)                      # assignment of deterministic node 'b' with the exponential function with parameter 'a'
+    RevBayes > b                                # printing the value of 'b'
+    RevBayes > c := ln(b)                       # assignment of deterministic node 'c' with logarithmic function with parameter 'b'
+    RevBayes > c                                # printing the value of 'c'
 
 For example, see the difference to the creation of variable 'd', which is a constant variable.
 
-    RevBayes > d <- ln(b)                                 # assignment of constant node 'd' with the value if the logarithmic function with parameter 'b'
-    RevBayes > d                                          # printing the value of 'd'
+    RevBayes > d <- ln(b)                       # assignment of constant node 'd' with the value if the logarithmic function with parameter 'b'
+    RevBayes > d                                # printing the value of 'd'
 
 Currently, the variables 'c' and 'd' have the same value. We can check this using the equal comparison (<code>==</code>).
 
@@ -61,11 +61,11 @@ Currently, the variables 'c' and 'd' have the same value. We can check this usin
 
 Now, if we assign a new value to variable 'a', the value of 'a' changes. This has the consequence that all deterministic variables that use 'a' as a parameter, i.e., the variable 'b', change their value automatically too.
 
-    RevBayes > a <- 2                                     # reassignment of variable a; every deterministic node which has 'a' as a parameter changes its value
-    RevBayes > a                                          # printing the value of 'a'
-    RevBayes > b                                          # printing the value of 'b'
-    RevBayes > c                                          # printing the value of 'c'
-    RevBayes > d                                          # printing the value of 'd'
+    RevBayes > a <- 2                           # reassignment of variable a; every deterministic node which has 'a' as a parameter changes its value
+    RevBayes > a                                # printing the value of 'a'
+    RevBayes > b                                # printing the value of 'b'
+    RevBayes > c                                # printing the value of 'c'
+    RevBayes > d                                # printing the value of 'd'
     RevBayes > e
 
 Since variable 'd' was a constant variable it did not change its value. If you want to know what type of variable you created or which other variables depend on it, then you can type in 
@@ -77,22 +77,22 @@ which shows you the structural information of a variable.
 Finally, we show how to create the third type of variables in Rev, the stochastic variables. We will create a random variable 'x' from an exponential distribution with parameter 'lambda'.  
 
     RevBayes > # Variable assignment: stochastic
-    RevBayes > lambda <- 1                                # assign constant node 'lambda' with value '1'
-    RevBayes > x ~ exponential(lambda)                    # create stochastic node with exponential distribution and parameter 'lambda'
+    RevBayes > lambda <- 1                      # assign constant node 'lambda' with value '1'
+    RevBayes > x ~ exponential(lambda)          # create stochastic node with exponential distribution and parameter 'lambda'
 
 The value of 'x' is a random draw from the distribution. You can see the value and the probability (or log-probability) of the current value under the current parameter values by
 
-    RevBayes > x                                          # print value of stochastic node 'x'
-    RevBayes > x.probability                              # print the probability if 'x'
-    RevBayes > x.lnProbability                            # print the log-probability if 'x'
+    RevBayes > x                                # print value of stochastic node 'x'
+    RevBayes > x.probability                    # print the probability if 'x'
+    RevBayes > x.lnProbability                  # print the log-probability if 'x'
 
 Similarly, we create a random variable 'y' from a normal distribution by
 
     RevBayes > mu <- 0
     RevBayes > sigma <- 1
     RevBayes > y ~ norm(mu,sigma)	
-    RevBayes > y.probability                              # print the probability if 'y'
-    RevBayes > y.lnProbability                            # print the log-probability if 'y'
+    RevBayes > y.probability                    # print the probability if 'y'
+    RevBayes > y.lnProbability                  # print the log-probability if 'y'
 
 
 
