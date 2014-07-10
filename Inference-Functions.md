@@ -5,15 +5,10 @@ Functions implemented for inference are derived from the abstract class Abstract
   * Explanation of the AbstractInferenceFunction 
   * Example using the exponential function already implemented. 
 
-  
-
 
 * * *
 
   
-
-
-[TOC]
 
 ## An Example: the exponential function (Func_exp)
 
