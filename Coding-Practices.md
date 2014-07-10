@@ -1,5 +1,3 @@
-[TOC]
-
 ## Mandatory Coding Practices
 
   * Use no tabs; insert four (4) spaces instead. 
