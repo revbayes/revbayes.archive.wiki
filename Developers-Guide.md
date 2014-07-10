@@ -180,7 +180,4 @@ It is more efficient to ask for a pointer if you want to keep the object than fo
 
 4) Pass by constant pointer: 
 
-You should try to use as rare as possible parameters with constant pointers. Situations when you might want to use constant pointers are when you want to keep this object, but you want to share the ownership. This is the case with DAG node or variables, for instance several distributions might have the same variable as an argument. You probably don't want to have independent copies because if the variable is updated, all the other variables which have this variables as an argument want to have the updated variable. 
-    
-      a 
-    
+You should try to use as rare as possible parameters with constant pointers. Situations when you might want to use constant pointers are when you want to keep this object, but you want to share the ownership. This is the case with DAG node or variables, for instance several distributions might have the same variable as an argument. You probably don't want to have independent copies because if the variable is updated, all the other variables which have this variables as an argument want to have the updated variable.
