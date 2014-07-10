@@ -134,9 +134,9 @@ We currently have the following types of argument rules:
 
 If you are unsure whether to expect a single value or a vector of values, you can specify the rule to receive a vector of values. Then, the parser will make sure that you will get a vector of values, even if the user called the function with a single, plain (i.e. non-vector type) element. The parser will simple create a new value of the vector type with only a single element. Note, this might be not type safe in the current implementation for dynamic DAG evaluation. Also note, that we have strong type checking, that means that we only allow the expected type, a derived class of the type, or a constant object which can be converted into the required type. 
 
-Creating [Parser_Functions]: these functions are only executed in Rev environment. Examples include clear(), ls(), print(), quit(). 
+Creating [Parser Functions](Parser-Functions): these functions are only executed in Rev environment. Examples include clear(), ls(), print(), quit(). 
 
-Creating [Inference_Functions] 
+Creating [Inference-Functions](Inference-Functions)
 
 ### Distributions
 
