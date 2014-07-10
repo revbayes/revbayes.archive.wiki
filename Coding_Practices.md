@@ -8,12 +8,12 @@
      
         if ( true ) {
         
-            &lt;some code&gt;  
+            <some code>;  
         }
         
         if ( true )
         {
-            &lt;some code&gt;
+            <some code>;
         }
     
 
