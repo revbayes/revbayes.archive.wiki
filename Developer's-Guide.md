@@ -2,11 +2,6 @@ This document is for those who want to work in the backend of RevBayes. This inc
 
 We have some general guidelines about memory management, documenting the code, and testing the functionality. It might be helpful if you read these too before implementing your own classes in RevBayes. 
 
-  
-
-
-[TOC]
-
 ## Class hierarchy
 
 Here is an overview of the class hierarchy containing only the most important interfaces in RevBayes. It should help you find the inheritance structures and you should look up all base classes of your new class to find the functions you need to overwrite. 

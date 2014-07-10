@@ -1,5 +1,3 @@
-[TOC]
-
 ## Mandatory Coding Practices
 
   * Use no tabs; insert four (4) spaces instead. 
@@ -8,12 +6,12 @@
      
         if ( true ) {
         
-            &lt;some code&gt;  
+            <some code>;  
         }
         
         if ( true )
         {
-            &lt;some code&gt;
+            <some code>;
         }
     
 

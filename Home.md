@@ -1,8 +1,42 @@
-Welcome to your wiki!
+## Introduction
 
-This is the default page, edit it as you see fit. To add a new page simply reference it within brackets, e.g.: [SamplePage].
+RevBayes is a statistical phylogenetics software project. It exploits the graphical models framework in developing flexible inference and simulation software for statistical problems in evolutionary biology, phylogenetics, and comparative genomics. 
 
-The wiki uses [Markdown](/p/revbayes/wiki/markdown_syntax/) syntax.
+RevBayes provides three things: 
 
-[[members limit=20]]
-[[download_button]]
+  * A C++ library for statistical phylogenetics (the **core**) 
+  * An R-like **computing environment** (aka the _language_) 
+  * A GUI for constructing phylogenetic model graphs and statistical phylogenetics workflows (the **gui**) 
+
+The **core** library is intended for rapid development of statistical phylogenetics software. It provides a number of functions and objects for reading common formats of phylogenetic data, constructing complex phylogenetic graphical models, and using these models for simulation or inference. There is also a wide range of utility functions and functions for variable transformation. 
+
+The **computing environment** uses its own language, _Rev_, to allow users to interactively build large and complex models based on graphical models concepts, and then run simulation or inference on those models. The language is similar to R and the BUGS language, but it is more of an object-oriented language than a functional language and it is more strongly typed than R. Nevertheless, it is sufficiently similar to R that most R users will find the language quite familiar. Perhaps the most powerful feature of the language is that it allows users to easily construct novel models by combining known model components, such as data types and distributions, into new configurations that have not been explored previously. 
+
+Finally, the **gui** is an app for the Mac that provides a graphical environment for the construction of phylogenetic graphical models and for statistical phylogenetics workflows. By dragging and dropping symbols onto your model or workflow panes, you can easily build phylogenetic graphical models and use them in various types of analyses. 
+
+## Quick Guide to the Content
+
+This wiki contains the documentation of RevBayes. Check out the following categories: 
+
+  * If you are looking for a general **introduction** to RevBayes, please go to the [Introduction] page. 
+  * We have accumulated a couple of **tutorials**, and we will keep adding more. Have a look at the [Tutorials] page. 
+  * If you are interested in **developing** for RevBayes, please read the [Developers] page. 
+
+  
+
+
+## Software executables and downloads
+
+As usual there are different options for downloading the software. You can download a pre-compiled executable for some of the common operating systems or a cmake compilable source version [downloads](https://sourceforge.net/projects/revbayes/files/). If you are very eager you can also try to compile the latest sources from the [git repository](https://sourceforge.net/p/revbayes/code-git/ci/master/tree/). 
+
+## Some History and a Look Ahead
+
+The RevBayes project was started in the summer of 2009 by Sebastian Höhna, John Huelsenbeck and Fred Ronquist. However, the history goes back all the way to 2005, when a group of Bayesian phylogeneticists met in San Diego to discuss the appropriate design of the next generation of Bayesian phylogenetics software, specifically the sequel to the widely used MrBayes 3. The group originally included Bret Larget, Donald Simon, John Huelsenbeck and Fred Ronquist. They were later joined by Marc Suchard. 
+
+Eventually, the work led to the development of MrBayes 4, a pilot implementation of a computing environment for Bayesian phylogenetics. MrBayes 4 provided a simple computing language and had a sophisticated computational machinery for MCMC and Metropolis-coupled MCMC. Most of the programming on MrBayes 4 was done in 2005 to 2007 by Paul van der Mark, a postdoc in the Ronquist lab who had a computer science PhD from a compiler group in Leiden. Isabel Sanmartín and Ronquist used MrBayes 4 in some of the first Bayesian analyses of biogeography problems. 
+
+In 2007, work started on a more stable, long-term code base. Huelsenbeck moved to Berkeley, met Michael Jordan, and discovered the graphical models formalism. Ronquist moved to Stockholm, where he developed the grammar for a more complete computing language. In 2009, when Höhna came to Stockholm as a PhD student in mathematical statistics under Tom Britton, more active work started on the new code base. It was decided to rename the project _RevBayes_ because it shared so little with MrBayes. An early version of the computing environment and a preview of the gui were presented at a workshop in Berkeley in the fall of 2011. Bastien Boussau, Tracy Heath and Michael Landis joined the development team in 2011-2012. 
+
+Besides the developers, a large number of people have contributed ideas or input to the project. In particular, we would like to acknowledge Marc Suchard, Nicolas Lartillot, Isabel Sanmartín, Brian Moore, and Tanja Stadler. 
+
+A manuscript describing graphical model representation in phylogenetics is currently under revision ([Graphical Model manuscript](http://arxiv.org/abs/1312.2386)). The first release of RevBayes is expected in the summer of 2014, and a NESCENT workshop for users is planned for the late summer or early fall. When plans are finalized, they will be posted here. 
