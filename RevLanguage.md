@@ -9,7 +9,7 @@ The type of a variable in the RevLanguage is automatically determined. Therefore
 
 such as 
     
-      a <var_name>; in <container> ) <statement(s)>
+      a <var_name> in <container> <statement(s)>
     
 
 A simple example of a loops is 
