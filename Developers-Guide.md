@@ -6,7 +6,7 @@ We have some general guidelines about memory management, documenting the code, a
 
 Here is an overview of the class hierarchy containing only the most important interfaces in RevBayes. It should help you find the inheritance structures and you should look up all base classes of your new class to find the functions you need to overwrite. 
 
-![](https://github.com/revbayes/code/raw/master/images/RevBayesClassDiagram.png)
+[[ RevBayesClassDiagram.png ]]
 
 The class diagram contains all the important interfaces and their inheritance structure, which you need to know to implement functions, distributions and moves. Additionally, it contains the methods of these classes, which are described more in detail below. Method names in italics are pure virtual and should be overwritten in all non-abstract classes, method names in xxx can be overwritten and method names in plain text should not be overwritten. 
 
