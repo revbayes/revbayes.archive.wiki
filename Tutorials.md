@@ -20,7 +20,7 @@ On this side we link you to some tutorials on RevBayes. It might be useful to ha
 
 We have the following tutorials currently available. First, the simple tutorials giving a brief introduction to RevBayes: 
 
-  * [Simple_RevBayes_language_Tutorial] 
+  * [[Rev command-line tutorial]] 
   * A simple [tutorial](Normal-model) on how to create a model. 
 
 Second, the phylogenetic model tutorials: 
