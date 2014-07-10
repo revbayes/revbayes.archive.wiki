@@ -1,12 +1,10 @@
-[TOC]
-
 ## Implementing a New Model
 
 Some helpful things to get started: 
 
 ### Drawing a graphical model
 
-Look at some other examples ([GMs]). You should ask yourself the following questions: 
+Look at some other examples ([[Graphical Models]]). You should ask yourself the following questions: 
 
   1. What are the datatypes of my variables? 
   2. On which other variables does the variable depend? 
