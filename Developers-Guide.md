@@ -14,7 +14,7 @@ The class diagram contains all the important interfaces and their inheritance st
 
 All classes in RevBayes should derive from RbObject, our main base class. 
 
-**Functions you have to overwrite:**
+_**Functions you have to overwrite:**_
 
 **clone()**: The clone function should make a deep copy of the object and return a pointer to the cloned object. Commonly this function will just call the copy constructor. We use the clone function so that we can create copies of the actual object (the derived class implementation) even if we only have a pointer to the base class. 
     
@@ -86,7 +86,7 @@ For more information about arguments, please read section [Functions](Developers
 
 We get here a pointer to a constant variable, which means that we cannot change the arguments value. If we want to, we have to create a copy of the argument. Member variables should be stored as pointers to a constant Variable. Therefore, if the variable changes, e.g. by setting a new value to it from the RevLanguage, the value of the member variable will automatically change too and we do not need to ask every time when the member function is re-executed if the variable has changed. Note, because of memory management issues you need to either use an RbConstVariablePtr or to increment (and decrement) the reference counter of the variable manually. The reason is that multiple objects can have a pointer to the same variable and the ownership is not clearly defined. In that way member variables behave exactly the same way as arguments of functions (they are actually arguments of the constructor function). Especially since distributions are member objects too and get their distribution parameters set by the constructor function, this design is quite useful. 
 
-_Functions you probably do not want to overwrite (only in specific cases and done carefully):_
+_**Functions you probably do not want to overwrite (only in specific cases and done carefully):**_
 
 **executeMethod()**: Member function calls in the RevLanguage lead to a call of 'executeMethod()' of member objects. Currently we return here a RbLanguageObject reference. The actual function is executed in 'executeOperation()'. We have this two stage function call because we might have to shift to a paradigm that return DAG nodes for some functions, e.g. 'getVariable()' in TreePlate and Mixture. For simplicity, there will be then the simple call 'executeMethod()' which still returns RbLanguageObjects and 'executeMethod()' will by default wrap the return value into a constant DAG node. TreePlate and Mixture might want to overwrite 'executeMethod()'. 
 
@@ -107,7 +107,7 @@ We have several different container type objects, which are currently vectors an
 
 #### Plates and mixtures
 
-For more details on plates and mixtures, please see [Plates_and_mixtures]. 
+For more details on plates and mixtures, please see [[Plates_and_mixtures]]. 
 
 ### Functions
 
