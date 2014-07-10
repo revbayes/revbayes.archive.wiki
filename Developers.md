@@ -38,12 +38,12 @@ In order to process the XML-file it has to comply to the xml-standard. One way t
 
 ## Coding Practices
 
-Before you start working on RevBayes, please have a look first on the [[coding practices]](Coding Practices). Don't feel overwhelmed or stopped by these guidelines. We only try to increase the coding quality and standard of the code in RevBayes, but we encourage as many people as possible to contribute to the project. These coding practice should help to follow a common design, especially in formatting and commenting your code. 
+Before you start working on RevBayes, please have a look first on the [coding practices](Coding Practices). Don't feel overwhelmed or stopped by these guidelines. We only try to increase the coding quality and standard of the code in RevBayes, but we encourage as many people as possible to contribute to the project. These coding practice should help to follow a common design, especially in formatting and commenting your code. 
 
 ## Commit Practices
 
-Before you commit new code, please read the [[commit practices]](Commit Practices). Nothing is as annoying as a broken code by an careless commit. Therefore we encourage you to follow our small checklist before you commit the code. 
+Before you commit new code, please read the [commit practices](Commit Practices). Nothing is as annoying as a broken code by an careless commit. Therefore we encourage you to follow our small checklist before you commit the code. 
 
 ## Testing
 
-We currently have a very simple test environment. Have a look at the [[description]](Testing). 
+We currently have a very simple test environment. Have a look at the [test practices](Testing). 
