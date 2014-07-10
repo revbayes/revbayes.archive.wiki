@@ -3,16 +3,16 @@
   * Use no tabs; insert four (4) spaces instead. 
   * For curly braces, use either one of the two styles indicated below according to your preferences: 
     
-     
-        if ( true ) {
+```cpp   
+if ( true ) {
+    # some code
+}
         
-            <some code>;  
-        }
-        
-        if ( true )
-        {
-            <some code>;
-        }
+if ( true )
+{
+    # some code
+}
+```
     
 
   * To ensure that other developers can safely use a RevBayes class, make sure there is either 
