@@ -15,8 +15,7 @@ You can find a more detailed description of the RevLanguage in the [developers g
 
 If you want to get started programming in RevBayes and you want to use one of the standard IDEs, then we have some short tutorials for you how to set these up. Currently we have tutorials for: 
 
-  * [[Xcode4]] 
-  * [[Xcode5]]
+  * [[Xcode]]
   * [[CMake]] 
   * [[Netbeans]]
 
