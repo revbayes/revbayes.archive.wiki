@@ -1,5 +1,3 @@
-[TOC]
-
 ## Introduction
 
 RevBayes is a statistical phylogenetics software project. It exploits the graphical models framework in developing flexible inference and simulation software for statistical problems in evolutionary biology, phylogenetics, and comparative genomics. 
