@@ -34,7 +34,19 @@ The help is arranged into help entries. Each help entry should correspond exactl
 
 The reason for using a help file system where the entries and files are arranged like this is to allow RevBayes to quickly find the appropriate help entry on the fly by first looking up the correct file and then finding the correct entry in that file. The format of the help entries is different for functions and for types. For more information on the structure of each of these types of help entries, see [[Function Help Entry]] and [[Type Help Entry]]. RevBayes uses the xml files to automatically generate help information in text format in the console, and in html format for the web. 
 
-In order to process the XML-file it has to comply to the xml-standard. One way to make sure it complies is to check it on World Wide Web Consortiums (W3C) [online validator](http://validator.w3.org/). 
+In addition to the XML file format, it is also possible to genereate corresponding HTML files. A utility <repo>/project/cmake/help-html-generator can be used to generate the HTML files that are located in <repo>/help/html folder. It's a good practice to run this utility after each change to the XML files.
+
+For the xml files to be correctly parsed and displayed, they have to conform to a schema definition. Each xml file should have the following header:
+
+```xml
+<?xml version="1.0"?>
+<?xml-stylesheet href="lib/help.xsl" type="text/xsl"?>
+<revbayes-help
+    xmlns="http://www.revbayes.org/schema/help-entry"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.revbayes.org/schema/help-entry lib/rb-help-entry.xsd"
+>
+```
 
 ## Coding Practices
 
