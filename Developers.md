@@ -50,7 +50,7 @@ For the xml files to be correctly parsed and displayed, they have to conform to 
 
 followed by the appropriate function or type entry. This header states that the schema to use is located at lib/rb-help-entry.xsd relative to the xml files. 
 
-There are a number of ways to validate the file against the schema, probably one of the easiest method would be to use a xml-editor that is aware of the schema definition and can give feedback and auto-completion as the help file is edited.
+There are a number of ways to validate the file against the schema, one easy method would be to use a xml-editor that is aware of the schema definition and can give feedback and auto-completion as the help file is edited, Netbeans is one of many good xml editors with this capabilities.
 
 **HTML format**
 
