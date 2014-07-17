@@ -35,6 +35,7 @@ The help is arranged into help entries. Each help entry should correspond exactl
 The reason for using a help file system where the entries and files are arranged like this is to allow RevBayes to quickly find the appropriate help entry on the fly by first looking up the correct file and then finding the correct entry in that file. The format of the help entries is different for functions and for types. For more information on the structure of each of these types of help entries, see [[Function Help Entry]] and [[Type Help Entry]]. RevBayes uses the xml files to automatically generate help information in text format in the console, and in html format for the web. 
 
 **XML file format**
+
 For the xml files to be correctly parsed and displayed, they have to conform to a schema definition. A schema definition describes how the elements are structured, if they are mandatory and how many times the can/must occure. Each xml file should have the following header:
 
 ```xml
