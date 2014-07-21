@@ -26,9 +26,9 @@ To add your test example for execution you need to add it into Test.cpp.
            TestGtrModel testGtr = TestGtrModel("data/primates.nex", "trees/primates.tree", 10000);
            testGtr.run();
        } catch (RbException &e) {
-           std::cout <AbstractCharacterData*> data = NclReader::getInstance().readMatrices(alignmentFilename);
-       std::cout <TimeTree*> trees = NclReader::getInstance().readTimeTrees( treeFilename );
-       std::cout <double> *a = new ConstantNode("a", new double(1.0) );
+           std::cout &lt;AbstractCharacterData*&gt; data = NclReader::getInstance().readMatrices(alignmentFilename);
+       std::cout &lt;TimeTree*&gt; trees = NclReader::getInstance().readTimeTrees( treeFilename );
+       std::cout &lt;double&gt; *a = new ConstantNode("a", new double(1.0) );
     
 
 You need to pass an object that you allocated to the constructor. The DagNode will take ownership over the object and delete it once the variable is deleted. 
@@ -37,14 +37,14 @@ You need to pass an object that you allocated to the constructor. The DagNode wi
 
 The constructor of a deterministic variables requires the name and a pointer to the function. Functions take in pointers of TypedDagNodes as arguments in the constructor. This is how the relationship between the variables is established. There might be some additional arguments in the constructor that change the behavior of the function but are not an actual part of the model graph. 
     
-       DeterministicNode<RateMatrix> *q = new DeterministicNode<RateMatrix>( "Q", new GtrRateMatrixFunction(er, pi) );
+       DeterministicNode&lt;RateMatrix&gt; *q = new DeterministicNode&lt;RateMatrix&gt;( "Q", new GtrRateMatrixFunction(er, pi) );
     
 
 #### Stochastic variables
 
 Stochastic variables are constructed with a name and a pointer to the distribution. The distribution will be associated from now on with the variable. The distribution draws a random value and thus initializes the variable. 
     
-       StochasticNode<double> > *pi = new StochasticNode<double> >( "pi", new DirichletDistribution(bf) );
+       StochasticNode&lt;double&gt; &gt; *pi = new StochasticNode&lt;double&gt; &gt;( "pi", new DirichletDistribution(bf) );
     
 
 ### Running an analysis
@@ -66,12 +66,12 @@ _void addParameter(const DagNode *n)_
 Simply adds a parameter to the set of parameters. This list is needed to that the model graph can as for all parameters of a function and then replace each one of them, one-by-one. 
 
   
-_const std::set<const DagNode*>&amp; getParameters()_  
+_const std::set&lt;const DagNode*&gt;&amp; getParameters()_  
 Returns the set of parameters. See addParameter(). 
 
 _getValue()_ Does bla bla bla while bla-bla-blaing. 
 
-_setDeterministicNode(DeterministicNode<valueType> *n)_
+_setDeterministicNode(DeterministicNode&lt;valueType&gt; *n)_
 
 ### Functions that you have to implement
 
@@ -89,21 +89,21 @@ _setDeterministicNode(DeterministicNode<valueType> *n)_
 
 Distributions are the RevBayes class that can be associated with a stochastic node. The value type of the stochastic node needs to match the value type of the distribution. Every stochastic DAG node holds its own independent instance of a distribution. 
 
-Commonly, you will derive your distribution from _TypedDistribution<valueType>_, which itself is derived from _Distribution_. There are other more specific base classes of distributions, e.g. _ContinuousDistribution_ for all continuous distributions. Only _ContinuousDistribution_ can be used when creating a _ContinuousStochasticNode_ which then can be used in a _SlidingMove_ etc. 
+Commonly, you will derive your distribution from _TypedDistribution&lt;valueType&gt;_, which itself is derived from _Distribution_. There are other more specific base classes of distributions, e.g. _ContinuousDistribution_ for all continuous distributions. Only _ContinuousDistribution_ can be used when creating a _ContinuousStochasticNode_ which then can be used in a _SlidingMove_ etc. 
 
-The stochastic node does not store the value itself but the distribution has to do this. The class TypedDistribution<valueType> does this and provides convenience access to the values (getValue() and setValue()). 
+The stochastic node does not store the value itself but the distribution has to do this. The class TypedDistribution&lt;valueType&gt; does this and provides convenience access to the values (getValue() and setValue()). 
 
-Parameters of the distribution should be of type _const TypedDagNode<paramValueType> *_. Every parameter needs to wrapped in a DAG node because the parameter might change and it is not guaranteed that the pointer to the actual parameter value remains constant. However, the pointer to the DAG node remains constant and the value can be obtain from the DAG node by calling _getValue()_. 
+Parameters of the distribution should be of type _const TypedDagNode&lt;paramValueType&gt; *_. Every parameter needs to wrapped in a DAG node because the parameter might change and it is not guaranteed that the pointer to the actual parameter value remains constant. However, the pointer to the DAG node remains constant and the value can be obtain from the DAG node by calling _getValue()_. 
 
 Additional attributes of the distributions, e.g. the number of sites of the character evolution model, that are fixed, should be of the primitive data type and not wrapped in a DAG node. 
 
 ### Inherited attributes that you can use
 
-_StochasticNode<valueType>* dagNode_  
+_StochasticNode&lt;valueType&gt;* dagNode_  
 The pointer to the DAG node owning this distribution. This is only for convenience and was added so that the distribution has access to the DAG structure and can get the information who are the children of this node. It can also call touch/keep/restore of the DAG node to delegate the call (see keep/restore/touch). The distribution does not own the DAG node. 
 
   
-_std::set<const DagNode*> parameters_  
+_std::set&lt;const DagNode*&gt; parameters_  
 The set of parameters of the distribution. The distribution knows its parameters so this is just for convenience when _getParameters_ is called. 
 
   
@@ -118,7 +118,7 @@ The current value of the distribution. The distribution owns it.
 _void addParameter(const DagNode *n)_  
 Adds a parameter to the set of parameters for this distribution. The set of parameters is needed for the cloning the entire DAG. 
 
-_const std::set<const DagNode*>&amp; getParameters()_  
+_const std::set&lt;const DagNode*&gt;&amp; getParameters()_  
 Get the set of 
 
   
@@ -126,7 +126,7 @@ _(const) valueType&amp; getValue()_
 Just returns the current value of the distribution. 
 
   
-_void setStochasticNode(StochasticNode<valueType> *n)_  
+_void setStochasticNode(StochasticNode&lt;valueType&gt; *n)_  
 Sets the stochastic node to which this distribution is attached to. See above the member definition. 
 
   
@@ -135,7 +135,7 @@ Sets the stochastic node to which this distribution is attached to. See above th
 ### Methods you have to implement
 
 _Distribution* clone()_  
-This function commonly just calls the copy constructor. You are responsible to write a proper deep copy here. Commonly a deep copy will use the same pointers to the parameters (_const TypedDageNode<paramType>*_) because we want a copy of the exact same distribution. Imagine the user just duplicated the variable. You might change the return type to a covariant return type. 
+This function commonly just calls the copy constructor. You are responsible to write a proper deep copy here. Commonly a deep copy will use the same pointers to the parameters (_const TypedDageNode&lt;paramType&gt;*_) because we want a copy of the exact same distribution. Imagine the user just duplicated the variable. You might change the return type to a covariant return type. 
 
   
 _double computeLnProbability()_  
@@ -154,7 +154,7 @@ For one reason or another, the parameter has changed and thus we need to change 
 
 ### Methods you may want to overwrite
 
-_void getAffected(std::set<DagNode *>&amp; affected, DagNode* affecter)_  
+_void getAffected(std::set&lt;DagNode *&gt;&amp; affected, DagNode* affecter)_  
 You may want to overwrite this function if downstream DAG nodes are effected if the parameter _affecter_ was touched. For instance, the mixture distribution overwrites this function because if the parameter values have changed, then we need to notify the DAG nodes that take in the mixture. A simple implementation just calls getAffected of the stochastic node (we have the pointer to it for exactly this situation). You should always overwrite _getAffected_ together with _keepSpecialization_, _restoreSpeciation_ and _touchSpecialization_. 
 
   
@@ -179,7 +179,7 @@ See _getAffected_. Either the value of this distribution or of one of the parame
 ## Instantiating the model
 
   * DAG explored and cloned using cloneDAG(), which calls each DagNode::clone() for each object. If parts of your DAG are not properly cloned, verify DagNode::clone() is implemented correctly for the affected DagNode. 
-  * To observe a value for a random variable (e.g. the alignment at the tips of a tree), call StochasticNode<valueType>::clamp(value). Observed (i.e. clamped) values contribute to the model likelihood, whereas unclamped values are considered to be part of the prior probability. 
+  * To observe a value for a random variable (e.g. the alignment at the tips of a tree), call StochasticNode&lt;valueType&gt;::clamp(value). Observed (i.e. clamped) values contribute to the model likelihood, whereas unclamped values are considered to be part of the prior probability. 
 
   
 
@@ -200,6 +200,6 @@ Answer: Make sure that each variable has a unique name identifier and that the g
   
 
 
-### 3\. Should I use std::vector<someType> > or use TypedDagNode<someType> >?
+### 3\. Should I use std::vector&lt;someType&gt; &gt; or use TypedDagNode&lt;someType&gt; &gt;?
 
 Answer: That depends ... 
