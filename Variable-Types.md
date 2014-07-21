@@ -1,5 +1,3 @@
-[TOC]
-
 ## Value and Reference Variables
 
 ### Original Solution
@@ -11,16 +9,17 @@ In the original definition of the Rev language, there are two kinds of variables
 
 A value variable is the default kind of variable and can represent a deterministic, stochastic or constant DAG node. A reference variable is an alias for a value variable or for a constant. 
 
-In a value expression (the rhs of a ’&lt;do something using a static index&gt;
+_Note: This next description and code block was not properly preserved when we migrated from the the old SF Wiki to SF's new MediaWiki. Update as appropriate._
+
+In a value expression (the rhs of a ’<do something using a static index>
     
-         &lt;update static index and other variables&gt;
+         <update static index and other variables>
       }
-    
 
 To make the BUGS solution work, it appears necessary to remove ‘while’ loops from Rev because it is so difficult to identify the appropriate loop variable. Furthermore, when static indices are used outside of loops, it seems that we would have to force the user to insert an extra loop (assuming we can expand 'in' expressions to support both vectors and single values): 
     
       for (i in theIndex)
-         &lt;statement for one-time execution using theIndex as a static index&gt;
+         <statement for one-time execution using theIndex as a static index>
     
 
 Sebastian: 
