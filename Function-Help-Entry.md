@@ -1,18 +1,16 @@
-This page describes the structure of a function help entry. See [Type_Help_Entry] for a description of the format used for a type help entry. Remember that all help entries must be wrapped inside a &lt;rebayes-help&gt; tag. 
+This page describes the structure of a function help entry. See [[Type-Help-Entry]] for a description of the format used for a type help entry. Remember that all help entries must be wrapped inside a `<rebayes-help>` tag. 
 
-The RevBayes help generator will reformat the text and will ignore any line breaks in the xml help files. However, it will respect paragraph tags ('&amp;lt;p&amp;gt;&amp;lt;/p&amp;gt;') in the 'description' and 'details' sections. The 'examples' and 'usage' sections use the CDATA format which preserves the exact format, character by character, used in the help file, and bypasses any xml parsing. This means that you can use symbols like &amp;lt; in the 'examples' section (typically in xml you cannot), and you can be guaranteed that line breaks are preserved. 
+The RevBayes help generator will reformat the text and will ignore any line breaks in the xml help files. However, it will respect paragraph tags (i.e. `<p></p>`) in the 'description' and 'details' sections. The 'examples' and 'usage' sections use the CDATA format which preserves the exact format, character by character, used in the help file, and bypasses any xml parsing. This means that you can use symbols like `<` in the 'examples' section (typically in xml you cannot), and you can be guaranteed that line breaks are preserved. 
 
 Please see the 'help' folder in the RevBayes repository for examples on how to structure RevBayes help files for functions. 
 
-[TOC]
-
 ## help-entry
 
-The &lt;function-help-entry&gt; is the base element for a function help entry. 
+The `<function-help-entry>` is the base element for a function help entry. 
 
 ## name
 
-The &lt;name&gt; item specifies the name for which this help entry is written. **This must be the same as the function name**. The user will be able to call the help either by typing '? name' or 'help(name)'. For example, the help entry for the 'cBDP' function would read '&lt;name&gt;cBDP&lt;/name&gt;'. Similarly, the help entry for a function named 'readCharacterData' would be '&lt;name&gt;readCharacterData&lt;/name&gt;'. 
+The `<name>` item specifies the name for which this help entry is written. **This must be the same as the function name**. The user will be able to call the help either by typing `? name` or `help(name)`. For example, the help entry for the 'cBDP' function would read `<name>cBDP</name>`. Similarly, the help entry for a function named 'readCharacterData' would be `<name>readCharacterData</name>`. 
 
 ## title
 
@@ -26,7 +24,7 @@ The description is a succinct explanation of the purpose of the function. All ba
 
 The usage section allows you to specify how to use the function. The usage specification should follow certain rules to give the user the best information about the use of the function. Specifically, the usage specification should give the return type of the function and the type and label (if any) of all arguments. Argument values should be given only for the arguments that have default values, otherwise argument values should not be given in the usage specification. Examples of how the function is used in practice should be reserved for the 'examples' section. 
 
-For example, an entry could look like '&lt;usage&gt;Void readCharacterData(String file)&lt;/usage&gt;'. One or more actual usage examples, like 'readCharacterData("data.nex")', would typically follow in the 'examples' section. 
+For example, an entry could look like `<usage>Void readCharacterData(String file)</usage>`. One or more actual usage examples, like `readCharacterData("data.nex")`, would typically follow in the 'examples' section. 
 
 ## argument
 
@@ -52,7 +50,7 @@ The allowed value types of the argument, e.g., Real (a real number) or String (a
 
 ### option
 
-If the value of an argument has to be picked from a list of permissible values, these options are listed as option items. For instance, a string argument may be used to indicate whether an input file is in "nexus" or "fasta" format, in which case the permissible values might be "nexus" and "fasta". This would be specified by '&lt;option&gt;"nexus"&lt;/option&gt; &lt;option&gt;"fasta"&lt;/option&gt;'. The option values will appear in the same order as in the xml help file. 
+If the value of an argument has to be picked from a list of permissible values, these options are listed as option items. For instance, a string argument may be used to indicate whether an input file is in "nexus" or "fasta" format, in which case the permissible values might be "nexus" and "fasta". This would be specified by `<option>"nexus"</option> <option>"fasta"</option>`. The option values will appear in the same order as in the xml help file. 
 
 ### defaultValue
 
@@ -64,7 +62,7 @@ The return type or value of the call. This could be any data type, e.g. PosReal 
 
 ## details
 
-Use this section to provide a more detailed description of the function, if needed. This would be an appropriate place to discuss scientific background, algorithm design, and other issues that might be of interest to users who want more background on the function. It would be very appropriate to cite references in this section, and give some contextual information about each citation. References are cited in text like this: '(Bayes 1763)'. 
+Use this section to provide a more detailed description of the function, if needed. This would be an appropriate place to discuss scientific background, algorithm design, and other issues that might be of interest to users who want more background on the function. It would be very appropriate to cite references in this section, and give some contextual information about each citation. References are cited in text like this: `(Bayes 1763)`. 
 
 ## author
 
@@ -96,20 +94,20 @@ This section can be used to refer to other help entries. Subitem:
 
 ### entry
 
-Each reference to another entry is provided within this tag. For instance, a reference to the 'mcmc' entry would appear as '&lt;entry&gt;mcmc&lt;/entry&gt;'. Note that the entries are case sensitive, like all object names in the Rev language. 
+Each reference to another entry is provided within this tag. For instance, a reference to the `mcmc` entry would appear as `<entry>mcmc</entry>`. Note that the entries are case sensitive, like all object names in the Rev language. 
 
 ## example
 
-The &lt;example&gt; section should be a Rev snippet that can run independently. This code will be tested! Data can be used if it is available in the standard distribution of RevBayes (in the data directory of the repo). Examples should run in less than 5 minutes on a standard machine. 
+The `<example>` section should be a Rev snippet that can run independently. This code will be tested! Data can be used if it is available in the standard distribution of RevBayes (in the data directory of the repo). Examples should run in less than 5 minutes on a standard machine. 
 
 To be able to enter literal code, you need a special format for the 'example' entry. Specifically, use this format: 
     
     
-    &lt;example&gt;
-    &lt;/example&gt;
+    <example>
+    </example>
     
 
-The only character sequence you cannot use inside your code block is ']]&gt;', which is the termination signal to the 
+The only character sequence you cannot use inside your code block is `]]>`, which is the termination signal to the 
     
     ![CDATA[
 
