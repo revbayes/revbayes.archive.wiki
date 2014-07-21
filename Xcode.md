@@ -11,7 +11,9 @@ Now select _Create a new Xcode project_. Choose a Command Line Tool project in C
 
 Remove all files that are automatically inserted into your project, such as _main.cpp_ or _main.m_, but keep the three empty directories _RevBayes_, _RevBayesCoreTest_, and _RevBayesGui_ (or whatever you called them). You should not touch the directories _Frameworks_ and _Products_. If anything goes wrong you can always start from scratch again. 
 
-The next step is to include the RevBayes source files and attach them to the appropriate targets. First, let us add the GUI source files. Select the _RevBayesGui_ directory in the left-most panel in Xcode (so that the source code files will end up in that directory). Click on _File_ in the menu bar and then on _Add files to "RevBayes"_. Select the directory _revbayes/trunk/src/gui_ and make sure that only the checkbox for the target RevBayesGui is selected. See the figure. [[img src=Add_Source.png]] 
+The next step is to include the RevBayes source files and attach them to the appropriate targets. First, let us add the GUI source files. Select the _RevBayesGui_ directory in the left-most panel in Xcode (so that the source code files will end up in that directory). Click on _File_ in the menu bar and then on _Add files to "RevBayes"_. Select the directory _revbayes/trunk/src/gui_ and make sure that only the checkbox for the target RevBayesGui is selected. See the figure.
+
+[[img/Add_Source.png]]
 
 Next, select the _RevBayes_ directory and open the _Add files to "RevBayes"_ dialog again. This time, add the files _revbayes/trunk/src/revlanguage_ and check the targets _RevBayesGui_ and _RevBayes_. Then select the _RevBayesCoreTest_ directory and open the _Add files to "RevBayes"_ dialog. Add the files _revbayes/trunk/src/test_ and check the target _RevBayesCoreTest_. Finally, select the _RevBayes_ project and open the _Add files to "RevBayes"_ dialog. Add the files _revbayes/trunk/src/core_ and check all targets (this will add the _core_ folder outside of the three target-specific folders). 
 
