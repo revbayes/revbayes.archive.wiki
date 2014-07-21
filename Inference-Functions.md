@@ -53,17 +53,17 @@ Once everything has been added/modified to include the new function and the prog
 
 It should work for very simple cases: 
     
-    RevBayes &gt; exp(2)
+    RevBayes > exp(2)
        7.389
-    RevBayes &gt; exp(2.0)
+    RevBayes > exp(2.0)
        7.389
-    RevBayes &gt; exp(-3.2)
+    RevBayes > exp(-3.2)
        0.041
-    RevBayes &gt; exp(-4)
+    RevBayes > exp(-4)
        0.018
     
 
 And it should also work for vectors of variables: 
     
-    RevBayes &gt; a 
+    RevBayes > a 
     
