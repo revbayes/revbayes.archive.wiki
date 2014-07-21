@@ -1,4 +1,4 @@
-Conventions: File paths are relative to the repository root. 
+/>/>/gonventions: File paths are relative to the repository root. 
 
 ## Preparations
 
@@ -9,13 +9,13 @@ $ which java
 responds with a file path, like /usr/bin/java, then you're fine, otherwise browse to the [java download page](http://java.com/en/download/) and download the JRE. 
 
   
-Now, browse to [netbeans download page](https://netbeans.org/downloads/) and download the C++ or "All" bundled Netbeans distribution. Navigate to the downloaded file in a terminal and run "chmod +x &lt;netbeans-script&gt;" then ./&lt;netbeans-script&gt; to install. Note, the "All" bundle will probably require JDK (Java Development Kit) to be installed on your computer, [download jdk](http://www.oracle.com/technetwork/java/javase/downloads/index.html). 
+Now, browse to [netbeans download page](https://netbeans.org/downloads/) and download the C++ or "All" bundled Netbeans distribution. Navigate to the downloaded file in a terminal and run "chmod +x <netbeans-script>" then ./<netbeans-script> to install. Note, the "All" bundle will probably require JDK (Java Development Kit) to be installed on your computer, [download jdk](http://www.oracle.com/technetwork/java/javase/downloads/index.html). 
 
   
 By default Netbeans has quite limited memory available and you probably want to increase it to make things run faster: 
 
-  * Open the configuration file, &lt;your home folder&gt;/netbeans-&lt;version&gt;/etc/netbeans.conf in a text editor. On a MacIntosh, the path is likely to be /Applications/NetBeans/NetBeans\ &lt;version&gt;.app/Contents/Resources/NetBeans/etc/netbeans.conf. 
-  * Prepend the settings to the default_options so that line will look like this: "netbeans_default_options="-J-Xmx2g -J-XX:+UseConcMarkSweepGC &lt;other settings&gt;". 
+  * Open the configuration file, <your home folder>/netbeans-<version>/etc/netbeans.conf in a text editor. On a MacIntosh, the path is likely to be /Applications/NetBeans/NetBeans\ <version>.app/Contents/Resources/NetBeans/etc/netbeans.conf. 
+  * Prepend the settings to the default_options so that line will look like this: "netbeans_default_options="-J-Xmx2g -J-XX:+UseConcMarkSweepGC <other settings>". 
 
   
 
