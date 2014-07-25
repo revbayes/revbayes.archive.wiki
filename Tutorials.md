@@ -4,7 +4,9 @@ The tutorials assume that you have already downloaded, compiled, and installed R
 
 For the exercises outlined in this tutorial, we will use RevBayes interactively by typing commands in the command-line program. The format of this exercise uses text bullets to delineate important steps. The various RevBayes commands are specified using <code>typewriter text</code>. And the specific commands that you should type (or copy/paste) into RevBayes are indicated by the text bullet and prompt. For example, after opening the RevBayes program, you can read your data file: 
 
-  * RevBayes > data <- readCharacterData("my-datafile.nex") 
+```
+RevBayes > data <- readCharacterData("my-datafile.nex")
+```
 
 . **DO NOT** type in <code>RevBayes ></code>, the prompt is included simply included to replicate what you see on your screen. 
 
