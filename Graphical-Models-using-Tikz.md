@@ -1,7 +1,27 @@
+## Using tikz with a standard .tex editor
+
+1) Paste the code in the **.tex preamble** section into your .tex file.
+
+2) Next, add the following code to the end your .tex file.
+
+```
+% line after preamble code
+\begin{document}
+    % paste the tikz .tex code here
+\end{document}
+```
+
+3) Paste the code in the **.tex body** section in where it says `% paste the tikz .tex code here`.
+
+## Using tikz with LaTeXiT
+
 1) Install [LaTeXiT](http://www.chachatelier.fr/latexit/).
 
-2) Create a new tikz preamble. Open LaTeXiT, open Preferences, click Templates, click '+' to add a new preamble type, rename the preamble 'tikz'. Paste the following into the preamble body.
+2) Create a new tikz preamble. Open LaTeXiT, open Preferences, click Templates, click '+' to add a new preamble type, rename the preamble 'tikz'. Paste the **.tex preamble** code into the preamble body. Close the Preferences window.
 
+3) Paste the code in the **.tex body** section into the LaTeXiT window.
+
+## .tex preamble
 ```
 % preamble
 \documentclass[10pt]{article}
@@ -36,7 +56,7 @@
 \tikzstyle{obmod}=[black, draw=black, line width=2pt, fill=black!20!white, shape=rectangle, rounded corners, minimum size=10mm, minimum width=20mm, minimum width=20mm]
 ```
 
-3) You can now create a simple tikz graphical model in LaTeX, e.g.
+## .tex body
 ```
 \begin{tikzpicture}
 \node[font=\Huge] at (-17.5,20) {a)};
