@@ -13,6 +13,8 @@
 
 3) Paste the code in the **.tex body** section in where it says `% paste the tikz .tex code here`.
 
+4) The image below should render after compiling your .tex file.
+
 ## Using tikz with LaTeXiT
 
 1) Install [LaTeXiT](http://www.chachatelier.fr/latexit/).
@@ -179,4 +181,5 @@
 \end{tikzpicture}
 ```
 
+## tikz image
 [[img/tikz_eg.png]]
