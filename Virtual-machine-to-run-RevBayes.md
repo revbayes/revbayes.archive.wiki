@@ -14,9 +14,11 @@ You can download a ready-to-use [[virtual machine](ftp:..pbil.univ-lyon1.fr/pub/
 Caveats:
 * The virtual machine runs a Linux distribution. Copying and pasting can be done using Ctrl+c and Ctrl+v, except in the terminal, where it's shift+Ctrl+c and shift+Ctrl+v. You should be able to copy and paste or drag and drop between your own machine and the virtual machine.
 * The RevBayes version installed can be updated using the usual git commands. To do so:
+
     ``git pull``
 
     ``cd revbayes/projects/cmake``
 
     ``./build.sh``
-And you should have a new version of revbayes in revbayes/projects/cmake/rb
+
+And you should have a new version of revbayes in ``revbayes/projects/cmake/rb``.
