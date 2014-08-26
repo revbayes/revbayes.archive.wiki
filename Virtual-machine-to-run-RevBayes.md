@@ -1,5 +1,5 @@
 Perhaps the easiest way to get RevBayes to run on your computer is to use a virtual machine. 
-You can download a ready-to-use [virtual machine] (ftp://pbil.univ-lyon1.fr/pub/boussau/PhyldogTutorialData/Phyldog-demo.ova). Once downloaded, import it using a virtualization tool such as Virtual Box. Here are some intructions for Virtual Box:
+You can download a ready-to-use [[virtual machine](ftp:..pbil.univ-lyon1.fr/pub/boussau/PhyldogTutorialData/Phyldog-demo.ova)]. Once downloaded, import it using a virtualization tool such as Virtual Box. Here are some intructions for Virtual Box:
 
     * download the phyldog-demo.ova file on your computer (also downloadable from here);
     * while downloading, if necessary, install both [VirtualBox] (https://www.virtualbox.org/wiki/Downloads) and [VirtualBox additions] (https://www.virtualbox.org/wiki/Downloads) (be careful to choose the right version for your system);
