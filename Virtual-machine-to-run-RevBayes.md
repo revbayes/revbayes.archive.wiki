@@ -4,8 +4,17 @@ You can download a ready-to-use [[virtual machine](ftp:..pbil.univ-lyon1.fr/pub/
 1. download the [[phyldog-demo.ova](ftp:..pbil.univ-lyon1.fr/pub/boussau/PhyldogTutorialData/Phyldog-demo.ova)] file on your computer (also downloadable from here);
 2. while downloading, if necessary, install both [[VirtualBox] (https://www.virtualbox.org/wiki/Downloads)] and [[VirtualBox additions] (https://www.virtualbox.org/wiki/Downloads)] (be careful to choose the right version for your system);
 3. run VirtualBox, and do File / Import a Virtual Application. Then, select the [[downloaded file] (ftp://pbil.univ-lyon1.fr/pub/boussau/PhyldogTutorialData/Phyldog-demo.ova)];
-4. once loaded, Virtualbox lets you to choose the number of CPUs and the amount of RAM you want to allow to this virtual machine;
+4. once loaded, Virtualbox lets you to choose the number of CPUs and the amount of RAM you want to allow to this virtual machine (2 Gb may be useful);
 5. start the virtual machine;
 6. the login is revbayes, as well as the password (US Qwerty Keyboard);
 7. once logged in, if your keyboard layout is not english/US, let’s go to the main menu named Application menu (upper left of the screen) : Settings / Keyboard. Go to Layout, uncheck Use system defaults and set your own layout;
 8. in Application menu / Settings / Display, you can also change the screen size.
+9. You can find a terminal emulator at the bottom panel of the screen.
+
+Caveats:
+* The virtual machine runs a Linux distribution. Copying and pasting can be done using Ctrl+c and Ctrl+v, except in the terminal, where it's shift+Ctrl+c and shift+Ctrl+v. You should be able to copy and paste or drag and drop between your own machine and the virtual machine.
+* The RevBayes version installed can be updated using the usual git commands. To do so:
+    git pull
+    cd revbayes/projects/cmake
+    ./build.sh
+And you should have a new version of revbayes in revbayes/projects/cmake/rb
