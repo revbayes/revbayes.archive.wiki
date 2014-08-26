@@ -9,7 +9,7 @@ You can download a ready-to-use [[virtual machine](ftp:..pbil.univ-lyon1.fr/pub/
 6. the login is revbayes, as well as the password (US Qwerty Keyboard);
 7. once logged in, if your keyboard layout is not english/US, let’s go to the main menu named Application menu (upper left of the screen) : Settings / Keyboard. Go to Layout, uncheck Use system defaults and set your own layout;
 8. in Application menu / Settings / Display, you can also change the screen size.
-9. You can find a terminal emulator at the bottom panel of the screen.
+9. You can find a terminal emulator at the bottom panel of the screen. The revbayes executable file is in revbayes/projects/cmake/rb, and tutorials are available in revbayes/tutorials
 
 Caveats:
 * The virtual machine runs a Linux distribution. Copying and pasting can be done using Ctrl+c and Ctrl+v, except in the terminal, where it's shift+Ctrl+c and shift+Ctrl+v. You should be able to copy and paste or drag and drop between your own machine and the virtual machine.
