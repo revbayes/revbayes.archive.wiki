@@ -1,4 +1,4 @@
-This page describes the structure of a function help entry. See [[Type-Help-Entry]] for a description of the format used for a type help entry. Remember that all help entries must be wrapped inside a `<rebayes-help>` tag. 
+This page describes the structure of a function help entry. See [[Type-Help-Entry]] for a description of the format used for a type help entry. Remember that all help entries must be wrapped inside a `<revbayes-help>` tag. 
 
 The RevBayes help generator will reformat the text and will ignore any line breaks in the xml help files. However, it will respect paragraph tags (i.e. `<p></p>`) in the 'description' and 'details' sections. The 'examples' and 'usage' sections use the CDATA format which preserves the exact format, character by character, used in the help file, and bypasses any xml parsing. This means that you can use symbols like `<` in the 'examples' section (typically in xml you cannot), and you can be guaranteed that line breaks are preserved. 
 
@@ -11,6 +11,10 @@ The `<function-help-entry>` is the base element for a function help entry.
 ## name
 
 The `<name>` item specifies the name for which this help entry is written. **This must be the same as the function name**. The user will be able to call the help either by typing `? name` or `help(name)`. For example, the help entry for the 'cBDP' function would read `<name>cBDP</name>`. Similarly, the help entry for a function named 'readCharacterData' would be `<name>readCharacterData</name>`. 
+
+## aliases
+
+The `<alias>` item adds another name to the help. For example, if your function has an alias in Rev, then you do not need to provide another help file with exactly the same content but simply can specify the alias for it here. In example alias is `<alias>dnBirthDeathConstant</alias>` for the dnBDP function.
 
 ## title
 
@@ -98,7 +102,7 @@ Each reference to another entry is provided within this tag. For instance, a ref
 
 ## example
 
-The `<example>` section should be a Rev snippet that can run independently. This code will be tested! Data can be used if it is available in the standard distribution of RevBayes (in the data directory of the repo). Examples should run in less than 5 minutes on a standard machine. 
+The `<example>` section should be a Rev snippet that can run independently. This code will be tested! Data can be used if it is available in the standard distribution of RevBayes (in the data directory of the repo). Examples should run in less than 5 minutes on a standard computer. 
 
 To be able to enter literal code, you need a special format for the 'example' entry. Specifically, use this format: 
     
