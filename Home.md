@@ -38,4 +38,7 @@ In 2007, work started on a more stable, long-term code base. Huelsenbeck moved t
 
 Besides the developers, a large number of people have contributed ideas or input to the project. In particular, we would like to acknowledge Marc Suchard, Benjamin Redelings, Isabel Sanmartín, Brian Moore, and Tanja Stadler. 
 
-A manuscript describing graphical model representation in phylogenetics is currently under revision ([Graphical Model manuscript](http://arxiv.org/abs/1312.2386)). The first release of RevBayes is expected in the summer of 2014, and a NESCENT workshop for users is planned for the late summer or early fall. When plans are finalized, they will be posted here. 
+A manuscript describing graphical model representation in phylogenetics was published in *Systematic Biology*. 
+...Höhna, Heath, Boussau, Landis, Ronquist, Huelsenbeck. 2014. [Probabilistic graphical model representation in phylogenetics](http://sysbio.oxfordjournals.org/content/63/5/753). Systematic Biology 63:753–771. [(arXiv preprint arXiv:1312.2386)](http://arxiv.org/abs/1312.2386)
+
+The first release of RevBayes is expected in December of 2014, and a NESCENT workshop for users is planned for the late summer or early fall. When plans are finalized, they will be posted here. 
