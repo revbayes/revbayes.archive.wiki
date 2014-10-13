@@ -28,7 +28,7 @@ If you have downloaded [GraphViz](http://www.graphviz.org/), then open the file 
 [[img/gamma_model.png]]
 
 
-Open the file ``gamma_model.dot`` in your text editor. The lines describing the model graph are:
+Open the file ``gamma_model.dot`` in your text editor. If you do not have GraphViz installed, copy the contents of this file into an online viewer like [[http://www.webgraphviz.com/]].
 ```
 digraph REVDAG {
    n_x [shape=oval, style=filled, fillcolor=gray, label="x"]
