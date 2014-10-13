@@ -25,7 +25,7 @@ The model object has a member method called ``.graph()`` which takes a file name
 ```
 
 If you have downloaded [GraphViz](http://www.graphviz.org/), then open the file ``gamma_model.dot`` with that program. It should look like this:
-[[img/gamma_model.png]
+[[img/gamma_model.png]]
 
 
 Open the file ``gamma_model.dot`` in your text editor. The lines describing the model graph are:
