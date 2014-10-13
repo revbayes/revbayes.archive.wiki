@@ -1,0 +1,1 @@
+In RevBayes you can generate a file in the [DOT](http://en.wikipedia.org/wiki/DOT_(graph_description_language))
