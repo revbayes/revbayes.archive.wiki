@@ -11,7 +11,7 @@ The **core** library is intended for rapid development of statistical phylogenet
 
 The **computing environment** uses its own language, _Rev_, to allow users to interactively build large and complex models based on graphical models concepts, and then run simulation or inference on those models. The language is similar to R and the BUGS language, but it is more of an object-oriented language than a functional language and it is more strongly typed than R. Nevertheless, it is sufficiently similar to R that most R users will find the language quite familiar. Perhaps the most powerful feature of the language is that it allows users to easily construct novel models by combining known model components, such as data types and distributions, into new configurations that have not been explored previously. 
 
-Finally, the **gui** is an app for the Mac that provides a graphical environment for the construction of phylogenetic graphical models and for statistical phylogenetics workflows. By dragging and dropping symbols onto your model or workflow panes, you can easily build phylogenetic graphical models and use them in various types of analyses. 
+Additionally, we are currently developing a **GUI** for interacting with RevBayes. It is an app for the Mac that provides a graphical environment for the construction of phylogenetic graphical models and for statistical phylogenetics workflows. By dragging and dropping symbols onto your model or workflow panes, you can easily build phylogenetic graphical models and use them in various types of analyses. The GUI is still under construction and will not be widely released quite yet.
 
 ## Quick Guide to the Content
 
