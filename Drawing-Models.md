@@ -1,0 +1,1 @@
+There are several options for visualizing a probabilistic graphical model.
