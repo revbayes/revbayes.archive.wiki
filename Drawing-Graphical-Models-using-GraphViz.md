@@ -23,3 +23,4 @@ The model object has a member method called ``.graph()`` which takes a file name
 ```
 > mymodel.graph("gamma_model.dot")
 ```
+
