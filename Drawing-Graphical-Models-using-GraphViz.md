@@ -6,4 +6,15 @@ Let's create a model where our observed value is drawn from a gamma distribution
 ```
 > alpha ~ dnExponential(1)
 > beta ~ dnExponential(0.5)
+> x ~ dnGamma(alpha, beta)
+```
+
+If we had an observed value for x, then we can clamp the data:
+```
+> x.clamp(8.0)
+```
+
+Then we can create our workspace model wrapper:
+```
+> mymodel = model(x)
 ```
