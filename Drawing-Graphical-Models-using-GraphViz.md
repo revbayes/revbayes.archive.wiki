@@ -4,5 +4,6 @@ In RevBayes you can generate a file in the [DOT](http://en.wikipedia.org/wiki/DO
 
 Let's create a model where our observed value is drawn from a gamma distribution, where the hyper parameters of the gamma distribution are each given exponential hyperpriors. In the Rev language we would specify our model:
 ```
-a
+> alpha ~ dnExponential(1)
+> beta ~ dnExponential(0.5)
 ```
