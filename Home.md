@@ -19,7 +19,7 @@ Finally, the **gui** is an app for the Mac that provides a graphical environment
 This wiki contains the documentation of RevBayes. Check out the following categories: 
 
   * If you are looking for a general **introduction** to RevBayes, please go to the [Introduction] page. 
-  * We have accumulated a couple of **tutorials**, and we will keep adding more. Have a look at the [Tutorials] page. 
+  * We have developed several **tutorials** each explicitly demonstrating how to perform different analyses in RevBayes. These will be curated on our main website, for now, please refer to our [Workshop](https://www.nescent.org/sites/academy/RevBayes_Workshop_Schedule) page.
   * If you are interested in **developing** for RevBayes, please read the [Developers] page. 
 
   
