@@ -19,4 +19,7 @@ Then we can create our workspace model wrapper:
 > mymodel = model(x)
 ```
 
-The model object has a member method called ``.graph()``
+The model object has a member method called ``.graph()`` which takes a file name string:
+```
+> mymodel.graph("gamma_model.dot")
+```
