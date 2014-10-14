@@ -41,4 +41,4 @@ As usual there are different options for downloading the software. You can downl
 
 For questions, help, inquiries, or general user support, please join our users' forum on google groups:
 
----[[https://groups.google.com/forum/#!forum/revbayes-users]]
+    [[https://groups.google.com/forum/#!forum/revbayes-users]]
