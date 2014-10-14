@@ -8,7 +8,7 @@ In 2007, work started on a more stable, long-term code base. Huelsenbeck moved t
 
 A manuscript describing graphical model representation in phylogenetics was published in *Systematic Biology*. 
 
-> Höhna, Heath, Boussau, Landis, Ronquist, Huelsenbeck. 2014. [Probabilistic graphical model representation in phylogenetics](http://sysbio.oxfordjournals.org/content/63/5/753). Systematic Biology 63:753–771. [(arXiv preprint arXiv:1312.2386)](http://arxiv.org/abs/1312.2386)
+> Höhna, Heath, Boussau, Landis, Ronquist, Huelsenbeck. 2014. [Probabilistic graphical model representation in phylogenetics](http://sysbio.oxfordjournals.org/content/63/5/753). *Systematic Biology* 63:753–771. [(arXiv preprint arXiv:1312.2386)](http://arxiv.org/abs/1312.2386)
 
 ### Acknowledgments
 
