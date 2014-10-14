@@ -6,10 +6,19 @@ Eventually, the work led to the development of MrBayes 4, a pilot implementation
 
 In 2007, work started on a more stable, long-term code base. Huelsenbeck moved to Berkeley, met Michael Jordan, and discovered the graphical models formalism. Ronquist moved to Stockholm, where he developed the grammar for a more complete computing language. In 2009, when Höhna came to Stockholm as a PhD student in mathematical statistics under Tom Britton, more active work started on the new code base. It was decided to rename the project _RevBayes_ because it shared so little with MrBayes. An early version of the computing environment and a preview of the gui were presented at a workshop in Berkeley in the fall of 2011. Bastien Boussau, Tracy Heath, Michael Landis, and Nicolas Lartillot joined the development team in 2011-2014. 
 
-Besides the developers, a large number of people have contributed ideas or input to the project. In particular, we would like to acknowledge Marc Suchard, Benjamin Redelings, Isabel Sanmartín, Brian Moore, and Tanja Stadler. 
-
 A manuscript describing graphical model representation in phylogenetics was published in *Systematic Biology*. 
 
 ...Höhna, Heath, Boussau, Landis, Ronquist, Huelsenbeck. 2014. [Probabilistic graphical model representation in phylogenetics](http://sysbio.oxfordjournals.org/content/63/5/753). Systematic Biology 63:753–771. [(arXiv preprint arXiv:1312.2386)](http://arxiv.org/abs/1312.2386)
 
+### Acknowledgments
+
+Besides the developers, a large number of people have contributed ideas or input to the project. In particular, we would like to acknowledge Marc Suchard, Benjamin Redelings, Isabel Sanmartín, Brian Moore, Tanja Stadler, Chi Zhang, Johan Dunfalk, Laurent Guéguen, Daniel Ayres, Sibon Li, and Lars Arvestad. 
+
 A [NESCent](http://nescent.org/) Academy Course called [**Phylogenetic Inference using RevBayes**](https://www.nescent.org/sites/academy/Phylogenetic_analysis_using_RevBayes) was held in August of 2014. We are extremely grateful for the enthusiasm and feedback we received from the 27 excellent workshop participants. Additionally, we would like to thank NESCent (and the US National Science Foundation) for funding and hosting our workshop. 
+
+### Funding
+
+Generous support has been provided by:
+* Swedish Research Council Grant 2011-5622 (F.R.)
+* US National Institutes of Health Grants GM-069801 and GM-086887 (J.P.H.)
+* US National Science Foundation Grant DEB-1256993 (supporting T.A.H.)
