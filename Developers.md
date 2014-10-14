@@ -4,7 +4,7 @@ We will start from here to direct to the different topics about programming in R
 
 ## Developers-Manual
 
-You can find a more detailed description of the RevLanguage in the [developers guide](Developers Guide). 
+Detailed information for developing in the RevBayes core is contained within the [developers guide](Developers Guide). 
 
   
 
