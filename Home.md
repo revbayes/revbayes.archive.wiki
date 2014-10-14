@@ -5,7 +5,7 @@ RevBayes is a statistical phylogenetics software project. It exploits the graphi
 RevBayes provides the following: 
 
   * A C++ library for statistical phylogenetics (the **core**) 
-  * ``Rev``, an interpreted language for specifying models and analyses. ``Rev`` is inspired by ``R`` and ``BUGS``.
+  * *Rev*, an interpreted language for specifying models and analyses. Rev is inspired by R and BUGS.
 
 The **core** library is intended for rapid development of statistical phylogenetics software. It provides a number of functions and objects for reading common formats of phylogenetic data, constructing complex phylogenetic graphical models, and using these models for simulation or inference. There is also a wide range of utility functions and functions for variable transformation. 
 
