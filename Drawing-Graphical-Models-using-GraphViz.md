@@ -24,3 +24,28 @@ The model object has a member method called ``.graph()`` which takes a file name
 > mymodel.graph("gamma_model.dot")
 ```
 
+If you have downloaded [GraphViz](http://www.graphviz.org/), then open the file ``gamma_model.dot`` with that program. It should look like this:
+[[img/gamma_model.png]]
+
+
+Open the file ``gamma_model.dot`` in your text editor. If you do not have GraphViz installed, copy the contents of this file into an online viewer like [[http://www.webgraphviz.com/]].
+```
+digraph REVDAG {
+   n_x [shape=oval, style=filled, fillcolor=gray, label="x"]
+   n_alpha [shape=oval, style=filled, fillcolor=white, label="alpha"]
+   n_alpha_offset [shape=record, style=filled, fillcolor=white, label="{alpha.offset|0}"]
+   n_0x7fea094e17f0 [shape=box, style=filled, fillcolor=white, label="1"]
+   n_beta [shape=oval, style=filled, fillcolor=white, label="beta"]
+   n_0x7fea094e1a80 [shape=box, style=filled, fillcolor=white, label="0.5"]
+   n_beta_offset [shape=record, style=filled, fillcolor=white, label="{beta.offset|0}"]
+   n_alpha -> n_x
+   n_alpha_offset -> n_alpha
+   n_0x7fea094e17f0 -> n_alpha
+   n_beta -> n_x
+   n_0x7fea094e1a80 -> n_beta
+   n_beta_offset -> n_beta
+   {rank=same; n_x;}
+   graph [bgcolor=lavenderblush2, pad=0.25]
+}
+```
+
