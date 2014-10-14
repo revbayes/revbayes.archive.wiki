@@ -6,15 +6,13 @@ We will start from here to direct to the different topics about programming in R
 
 Detailed information for developing in the RevBayes core is contained within the [developers guide](Developers Guide). 
 
-  
 
+## Compiling and Creating an IDE project
 
-## IDE Projects
+If you want to get started programming in RevBayes and you want to use one of the standard IDEs, then we have some short descriptions for compiling and project set-up using:
 
-If you want to get started programming in RevBayes and you want to use one of the standard IDEs, then we have some short tutorials for you how to set these up. Currently we have tutorials for: 
-
-  * [[Xcode]]
   * [[CMake]] 
+  * [[Xcode]]
   * [[Netbeans]]
 
 ## Developers' Guide: adding a new model
