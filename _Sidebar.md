@@ -1,11 +1,7 @@
 ###[[Home]]
 
-<!-- 
-###[[Introduction]]
- -->
+###[[Tutorials]]
 
 ###[[Developers]]
-
-###[[Tutorials]]
 
 ###[[Drawing-Models]]
