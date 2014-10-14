@@ -13,6 +13,15 @@ The **computing environment** uses its own language, _Rev_, to allow users to in
 
 Additionally, we are currently developing a **GUI** for interacting with RevBayes. It is an app for the Mac that provides a graphical environment for the construction of phylogenetic graphical models and for statistical phylogenetics workflows. By dragging and dropping symbols onto your model or workflow panes, you can easily build phylogenetic graphical models and use them in various types of analyses. The GUI is still under construction and will not be widely released quite yet.
 
+## RevBayes Features
+  * Bayesian inference using MCMC and other methods 
+  * Stochastic models of molecular and morphological evolution 
+  * Extendable to complex and hierarchical models 
+  * Flexible use for any combination of model and inference 
+  * Additional tools for pre- and post-analysis 
+
+
+
 ## Quick Guide to the Content
 
 This wiki contains the documentation of RevBayes. Check out the following categories: 
