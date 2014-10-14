@@ -37,3 +37,8 @@ This wiki contains the documentation of RevBayes. Check out the following catego
 
 As usual there are different options for downloading the software. You can download a pre-compiled  [executable](https://github.com/revbayes/revbayes/releases) for some of the common operating systems, a cmake [compilable source version](https://github.com/revbayes/revbayes), or a [virtual machine] (Virtual machine to run RevBayes) where RevBayes is already installed along with tutorial files. If you are very eager you can also try to compile the latest sources from the [git repository](https://github.com/revbayes/revbayes). 
 
+## Users' Forum
+
+For questions, help, inquiries, or general user support, please join our users' forum on google groups:
+
+...[[https://groups.google.com/forum/#!forum/revbayes-users]]
