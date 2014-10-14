@@ -1,4 +1,30 @@
-### Creating targets ###
+
+
+### XCode 5 Developers ###
+
+  * Open Xcode 5 and in the Welcome to Xcode window, choose Create a new Xcode Project 
+  * Select Command Line Tool and name it RevBayes 
+  * Add a new target for the tests by going to File-&gt;New-&gt;Target 
+  * Add as a Command Line Tool and name it RevBayesCoreTests 
+  * Delete the files in each of the directories including main.cpp so that RevBayes and RevBayesCoreTests are empty 
+  * Add the source files by selecting the appropriate directory and going to the "File" pull-down menu 
+    * Add the revbayes/src/revlanguage directory to RevBayes by going to File-&gt;Add Files to "RevBayes"... 
+      * Make sure that only the "RevBayes" target is selected 
+    * Add the revbayes/src/tests directory to RevBayesCoreTests by going to File-&gt;Add Files to "RevBayesCoreTests"... 
+      * Make sure that only the "RevBayesCoreTests" target is selected 
+    * Add the revbayes/src/core directory to RevBayes by going to File-&gt;Add Files to "RevBayes"... 
+      * Make sure that ALL targets are selected 
+    * Add the revbayes/src/libs to the RevBayes project and select both the RevBayes and RevBayesCoreTests targets 
+  * Add the boost library to your Xcode project 
+    * Select the RevBayes project and go to the BulidSettings, make sure that the RevBayes project is selected at the very top (otherwise, you must make this change for each target) 
+    * Under the "Search Paths" heading find the setting called "Header Search Paths" 
+    * Add the value: **"$(inherited) &lt;path to revbayes repository&gt;/revbayes/boost_1_55_0"** to both the Debug and Release, where &lt;path to revbayes repository&gt; = the location of the revbayes repository on your machine. 
+  * In the Xcode project build settings change some default settings 
+    * C++ Language Dialect: **GNU++98 [-std=gnu++98]**
+    * C++ Standard Library: **libstdc++ (GNU C++ standard library)**
+    * C Language Dialect: **GNU99 [-std=gnu99]**
+
+### Xcode 4 Developers ###
 RevBayes comes in three different flavors: the GUI, the computing environment and the core test suite. Here we will walk you through creating one RevBayes project in Xcode containing the three different targets. If you do not want all three targets, you can simply skip that target and all files that belong only to this target. For instance, if you do not want the GUI, then you do not need the GUI source files. Before we continue you should have created a local copy of the GitHub git directory containing the RevBayes code following the directions on GitHub. We will use the directory name _revbayes_ for the root of the RevBayes git directory. 
 
 Let's start with a clean fresh sheet and create a new project. If you have Xcode open, just click on _Window_ in the menu bar and then _Welcome to Xcode_. Otherwise, just double-click Xcode and you will get to the same window. 
@@ -24,27 +50,3 @@ You should now be able to compile and run the three different targets. If not, c
 You may want to change the working directory and set command line arguments for your targets. For instance, the computing environment will treat any command line argument as a path to a Rev language file to be processed. In the menu _Product_, select _Scheme_ and then _Edit Scheme..._, where you change working directory and command line argument settings under the _Arguments_ and _Options_ tabs. 
 
 **NB**! Xcode does not automatically include new files added by other developers to the repository. If files get added, your code will probably no longer compile. You can add the new files to your project by first removing the four code folders listed above and then adding them back in. Make sure you only remove the references, though, and not the files themselves, or you will have to start over from scratch... 
-
-### XCode 5 Developers ###
-
-  * Open Xcode 5 and in the Welcome to Xcode window, choose Create a new Xcode Project 
-  * Select Command Line Tool and name it RevBayes 
-  * Add a new target for the tests by going to File-&gt;New-&gt;Target 
-  * Add as a Command Line Tool and name it RevBayesCoreTests 
-  * Delete the files in each of the directories including main.cpp so that RevBayes and RevBayesCoreTests are empty 
-  * Add the source files by selecting the appropriate directory and going to the "File" pull-down menu 
-    * Add the revbayes/src/revlanguage directory to RevBayes by going to File-&gt;Add Files to "RevBayes"... 
-      * Make sure that only the "RevBayes" target is selected 
-    * Add the revbayes/src/tests directory to RevBayesCoreTests by going to File-&gt;Add Files to "RevBayesCoreTests"... 
-      * Make sure that only the "RevBayesCoreTests" target is selected 
-    * Add the revbayes/src/core directory to RevBayes by going to File-&gt;Add Files to "RevBayes"... 
-      * Make sure that ALL targets are selected 
-    * Add the revbayes/src/libs to the RevBayes project and select both the RevBayes and RevBayesCoreTests targets 
-  * Add the boost library to your Xcode project 
-    * Select the RevBayes project and go to the BulidSettings, make sure that the RevBayes project is selected at the very top (otherwise, you must make this change for each target) 
-    * Under the "Search Paths" heading find the setting called "Header Search Paths" 
-    * Add the value: **"$(inherited) &lt;path to revbayes repository&gt;/revbayes/boost_1_55_0"** to both the Debug and Release, where &lt;path to revbayes repository&gt; = the location of the revbayes repository on your machine. 
-  * In the Xcode project build settings change some default settings 
-    * C++ Language Dialect: **GNU++98 [-std=gnu++98]**
-    * C++ Standard Library: **libstdc++ (GNU C++ standard library)**
-    * C Language Dialect: **GNU99 [-std=gnu99]**
