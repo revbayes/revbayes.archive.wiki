@@ -4,8 +4,6 @@ We will start from here to direct to the different topics about programming in R
 
 ## Developers-Manual
 
-The basic syntax and use of RevBayes is described in our [user-manual](Introduction). We assume all developers are at least to some extend familiar with using RevBayes. 
-
 You can find a more detailed description of the RevLanguage in the [developers guide](Developers Guide). 
 
   
