@@ -1,4 +1,4 @@
-This is the main page for developers of RevBayes. You should only read this page if you are interested in developing in the backend of RevBayes. For the general introduction, please read the [introduction-to-rev](Introduction). 
+This is the main page for developers of RevBayes. You should only read this page if you are interested in developing in the backend of RevBayes. For the general introduction, please read the [introduction](Introduction-to-Rev). 
 
 We will start from here to direct to the different topics about programming in RevBayes. 
 
