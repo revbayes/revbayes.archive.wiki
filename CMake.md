@@ -1,6 +1,6 @@
 To compile the RevBayes core using cmake, follow these instructions: 
 
-  1. Download the source code from GitHub. 
+  1. Download the source code from GitHub: `git clone git@github.com:revbayes/revbayes.git revbayes`. 
   2. Go to 'revbayes/projects/cmake'. 
   3. Follow the instructions in the 'README.txt' file. 
 
